@@ -2,13 +2,13 @@
 
 ## 🚀 Overview
 
-This project focuses on predicting customer churn using machine learning techniques. Customer churn refers to customers who stop using a company's services. Identifying such customers helps businesses take proactive measures to improve retention.
+Customer churn is a critical problem for businesses, as losing customers directly impacts revenue and growth. This project aims to analyze customer data and build a machine learning model to predict whether a customer is likely to churn.
 
 ---
 
 ## 🎯 Objective
 
-To build a predictive model that identifies customers likely to churn based on demographic, billing, and service-related features.
+To develop a predictive model that identifies customers at risk of churn using demographic, billing, and service-related features.
 
 ---
 
@@ -20,7 +20,7 @@ The dataset used is the **Telco Customer Churn Dataset**.
 
 * Customer demographics (Gender, Senior Citizen, Tenure)
 * Account information (Contract type, Payment method)
-* Service details (Internet service, Online security, Tech support)
+* Service details (Internet service, Tech support, Online security)
 * Billing details (Monthly Charges, Total Charges)
 
 ### 🎯 Target Variable:
@@ -43,8 +43,8 @@ The dataset used is the **Telco Customer Churn Dataset**.
 
 ### 1. Data Preprocessing
 
-* Handled missing values
-* Converted data types
+* Converted `TotalCharges` to numeric format
+* Handled missing values using mean imputation
 * Encoded categorical variables
 * Scaled numerical features
 
@@ -53,15 +53,15 @@ The dataset used is the **Telco Customer Churn Dataset**.
 ### 2. Exploratory Data Analysis (EDA)
 
 * Analyzed churn distribution
-* Studied contract type vs churn
-* Created correlation heatmaps
-* Evaluated revenue impact
+* Compared contract types with churn rate
+* Visualized correlations using heatmaps
+* Studied revenue impact
 
 ---
 
 ### 3. Model Building
 
-Trained multiple classification models:
+The following classification models were trained:
 
 * Logistic Regression
 * Decision Tree
@@ -87,23 +87,41 @@ Models were evaluated using:
 | Decision Tree       | 72.32%      |
 | Random Forest       | 79.98%      |
 
-👉 **Best Model:** Random Forest (highest accuracy)
+👉 **Best Model:** Logistic Regression (highest accuracy)
+
+---
+
+## 🔍 Model Insights
+
+Although Random Forest is a more complex model, Logistic Regression performed slightly better in this case.
+
+This suggests that:
+
+* The dataset has relatively linear relationships
+* Simpler models can perform better than complex ones
+* Logistic Regression avoids overfitting in this scenario
+
+Additionally, Logistic Regression is preferred due to:
+
+* High interpretability
+* Faster training time
+* Competitive performance
 
 ---
 
 ## ⭐ Key Findings
 
-* Customers with **monthly contracts** have higher churn rates
+* Customers with **monthly contracts** have the highest churn rate
 * Higher **monthly charges** increase churn probability
 * Customers with **short tenure** are more likely to churn
-* Long-term customers show higher loyalty
+* Long-term customers are more loyal
 
 ---
 
 ## 💡 Business Insights
 
-* Customer retention is highly influenced by contract type
-* Pricing strategies play a major role in churn
+* Contract type is a major factor influencing churn
+* Pricing strategy significantly impacts customer retention
 * Early-stage customers require more engagement
 
 ---
@@ -112,16 +130,16 @@ Models were evaluated using:
 
 * Offer discounts for long-term (yearly) subscriptions
 * Improve onboarding experience for new customers
-* Provide loyalty rewards for long-term users
-* Target high-risk customers with personalized offers
+* Provide loyalty rewards for long-term customers
+* Identify high-risk customers and target them with retention strategies
 
 ---
 
 ## 🔮 Future Scope
 
-* Hyperparameter tuning to improve model performance
+* Perform hyperparameter tuning for better accuracy
 * Use advanced models like XGBoost
-* Deploy model using Streamlit for real-time predictions
+* Deploy the model using Streamlit for real-time predictions
 
 ---
 
@@ -139,7 +157,9 @@ Customer-Churn-Analysis/
 
 ## 📌 Conclusion
 
-This project successfully predicts customer churn using machine learning techniques. The insights derived can help businesses reduce churn and improve customer retention strategies.
+This project successfully predicts customer churn using machine learning techniques. Logistic Regression achieved the best performance with 81% accuracy.
+
+The insights derived from this analysis can help businesses take proactive measures to reduce churn and improve customer retention.
 
 ---
 
